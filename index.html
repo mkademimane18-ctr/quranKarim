@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b32">
+  <title>Al-Qur’ān Al-Karīm | Récitations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="quran.js" defer></script>
+</head>
+<body>
+  <div class="page-glow"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Accueil">
+      <span class="brand-mark">۞</span>
+      <span><strong>Al-Qur’ān</strong><small>AL-KARĪM</small></span>
+    </a>
+    <span class="top-note"><span class="live-dot"></span> Bibliothèque de récitations</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">ÉCOUTER · DÉCOUVRIR · MÉDITER</span>
+        <h1>La beauté du<br><em>Saint Coran.</em></h1>
+        <p>Retrouvez les sourates et écoutez leurs récitations par vos récitants préférés.</p>
+        <a class="hero-link" href="#bibliotheque">Explorer les sourates <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="arch arch-outer"></div><div class="arch arch-inner"></div>
+        <div class="ornament">۞</div>
+        <div class="arabic">الْقُرْآنُ الْكَرِيمُ</div>
+        <div class="art-caption">114 SOURATES <span>✦</span> UNE SEULE LUMIÈRE</div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Statistiques">
+      <div class="stat"><span class="stat-icon">☾</span><div><strong id="totalCount">114</strong><small>Sourates</small></div></div>
+      <div class="stat"><span class="stat-icon">♫</span><div><strong id="reciterCount">—</strong><small>Récitants disponibles</small></div></div>
+      <div class="stat"><span class="stat-icon">✧</span><div><strong id="verseCount">—</strong><small>Versets au total</small></div></div>
+    </section>
+
+    <section class="library" id="bibliotheque">
+      <div class="section-heading">
+        <div><span class="eyebrow">VOTRE BIBLIOTHÈQUE</span><h2>Les sourates</h2></div>
+        <span class="section-subtitle">Explorez les 114 chapitres</span>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Rechercher une sourate..." autocomplete="off"></label>
+        <label class="select-wrap"><span class="control-label">Récitant</span><select id="reciterSelect"><option value="">Chargement...</option></select></label>
+        <button id="sortBtn" class="tool-btn" type="button"><span>↕</span> Plus de versets</button>
+        <button id="randomBtn" class="random-btn" type="button"><span>✧</span> Surprends-moi</button>
+      </div>
+
+      <div id="highlight" class="highlight hidden" aria-live="polite"></div>
+      <div class="results-line"><p id="statusMessage" role="status">Chargement des sourates et des récitants...</p><span id="trackCount"></span></div>
+      <main id="tracksContainer" class="tracks-grid" aria-live="polite"></main>
+      <div id="emptyState" class="empty-state hidden"><span>⌕</span><h3>Aucune sourate trouvée</h3><p>Essayez un autre nom ou vérifiez votre recherche.</p></div>
+    </section>
+  </main>
+
+  <footer><span class="footer-mark">۞</span><p>Conçu pour découvrir et écouter les récitations du Saint Coran.</p><small>Données fournies par Quran.com API v4</small></footer>
+</body>
+</html>
